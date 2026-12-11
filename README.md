@@ -2,8 +2,6 @@
 
 <h3 align="center">I create my first working project</h3>
 
-Пункт1: Проект состоит из 2 файлов: tasker.py и db.py. В последней версии эти два файла объединены.
-
-<h2 align="center">ПРИЯТНОГО ТЕСТИРОВАНИЯ!!!<a/>
+Пункт1: Проект состоит из 2 файлов: tasker.py и db.py.
 
 Версия python - 3.12.
